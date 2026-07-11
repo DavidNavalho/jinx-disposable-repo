@@ -1,0 +1,4 @@
+JAF Forge 040 live proof
+branch: jaf-forge-040-live-dd487da8-9c2b-438b-b911-5703094db7e0
+proofPath: proofs/jaf-forge-040-live-dd487da8-9c2b-438b-b911-5703094db7e0.txt
+auditRef: github-action-live/dd487da8-9c2b-438b-b911-5703094db7e0
